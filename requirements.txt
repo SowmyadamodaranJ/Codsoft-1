@@ -1,0 +1,7 @@
+# Nova AI / RuleBot-AI - Dependencies
+# Install with: pip install -r requirements.txt
+
+pyttsx3>=2.90        # Text-to-speech for voice output
+SpeechRecognition>=3.10.0 # Voice input
+pyaudio>=0.2.13      # Microphone support for SpeechRecognition
+wikipedia>=1.4.0     # Knowledge lookup fallback for unknown queries
